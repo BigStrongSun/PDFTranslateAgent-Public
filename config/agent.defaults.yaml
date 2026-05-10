@@ -1,0 +1,34 @@
+global:
+  missing_info_mode: soft
+
+tools:
+  confidence_score:
+    low_threshold: 0.65
+
+  paper_translate:
+    attempts: 2
+    llm_block_budget: 40
+
+  run_pipeline:
+    base_url: http://127.0.0.1:5000/v1
+    model: auto
+    provider: openai
+    enable_vision_repair: true
+    skip_compile: false
+    emit_intermediate_json: true
+    llm_attempts: 2
+    llm_block_budget: 40
+    llm_timeout_sec: 30
+
+  run_local_translate_agent:
+    base_url: http://127.0.0.1:5000/v1
+    model: auto
+    provider: openai
+    local_only: true
+    skip_compile: false
+    disable_vision_repair: false
+    no_intermediate_json: false
+    llm_attempts: 1
+    llm_block_budget: 12
+    llm_timeout_sec: 30
+    timeout_sec: 7200

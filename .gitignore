@@ -1,0 +1,52 @@
+﻿# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets / local-only configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.secret
+*.token
+secrets/
+config/*.local.yaml
+config/*.local.yml
+config/*.local.json
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+
+# Generated outputs / runtime state
+artifacts/*
+!artifacts/.gitkeep
+/papers_repo/*
+!/papers_repo/.gitkeep
+!/papers_repo/README.md
+/workspace/
+*.tmp
+.codex_translate_*.txt
+assets_auto/
+/main.tex
+/main.pdf
+/progress.json
+/terminology.md
+/translation_log.md
+
+# Local samples and generated PDFs
+sample_smoke.pdf
+sample_pipeline_out/
+sample_pipeline_out_compile/
+
+# OS/editor
+.DS_Store
+Thumbs.db
